@@ -6,39 +6,39 @@
   and that the file was named correctly.
 -->
 
-## Step 3: Open a pull request
+## Adım 3: Pull request açın
 
-_Nice work making that commit! :sparkles:_
+_Bu commit'i başarıyla oluşturduk! :sparkles:_
 
-Now that you have made a change to the project and created a commit, it’s time to share your proposed change through a pull request!
+Proje üzerinde bir değişiklik yapıp commit oluşturduğunuza göre, önerilen değişikliğinizi pull request üzerinden paylaşmanın zamanı geldi!
 
-**What is a pull request?**: Collaboration happens on a _[pull request](https://docs.github.com/en/get-started/quickstart/github-glossary#pull-request)_. The pull request shows the changes in your branch to other people and allows people to accept, reject, or suggest additional changes to your branch. In a side by side comparison, this pull request is going to keep the changes you just made on your branch and propose applying them to the `main` project branch. For more information about pull requests, see "[About pull requests](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests)".
+**Pull request nedir?**: İş birliği bir _[pull request](https://docs.github.com/en/get-started/quickstart/github-glossary#pull-request)_ üzerinden gerçekleşir. Pull request, dalınızdaki değişiklikleri diğer kullanıcılara gösterir ve değişikliklerin kabul edilmesini, reddedilmesini veya ek öneriler yapılmasını sağlar. Yan yana karşılaştırmada bu pull request, dalınızda yaptığınız değişiklikleri koruyarak bunların `main` proje dalına uygulanmasını önerir. Pull request'ler hakkında daha fazla bilgi için "[Pull request'ler hakkında](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests)" sayfasına bakın.
 
-### :keyboard: Activity: Create a pull request
+### :keyboard: Etkinlik: Pull request oluşturun
 
-You may have noticed after your commit that a message displayed indicating your recent push to your branch and providing a button that says **Compare & pull request**.
+Commit işleminden sonra dalınıza yaptığınız son push işlemini ve **Compare & pull request** düğmesini gösteren bir mesaj görebilirsiniz.
 
 ![screenshot of message and button](/images/compare-and-pull-request.png)
 
-To create a pull request automatically, click **Compare & pull request**, and then skip to step 6 below. If you don't click the button, the instructions below walk you through manually setting up the pull request.
+Pull request'i otomatik oluşturmak için **Compare & pull request** seçeneğine tıklayın ve aşağıdaki 6. adıma geçin. Bu düğmeye tıklamazsanız, aşağıdaki talimatlar pull request'i elle kurmanızda size rehberlik eder.
 
-1. Click on the **Pull requests** tab in the header menu of your repository.
-2. Click **New pull request**.
-3. In the **base:** dropdown, make sure **main** is selected.
-4. Select the **compare:** dropdown, and click `my-first-branch`.
+1. Deponuzun üst menüsündeki **Pull requests** sekmesine tıklayın.
+2. **New pull request** seçeneğine tıklayın.
+3. **base:** açılır menüsünde **main** seçili olduğundan emin olun.
+4. **compare:** açılır menüsünü seçip `my-first-branch` dalına tıklayın.
 
    ![screenshot showing both branch selections](/images/pull-request-branches.png)
 
-5. Click **Create pull request**.
-6. Enter a title for your pull request. By default, the title will automatically be the name of your branch. For this exercise, let's edit the field to say `Add my first file`.
-7. The next field helps you provide a description of the changes you made. Here, you can add a description of what you’ve accomplished so far. As a reminder, you have: created a new branch, created a file, and made a commit.
+5. **Create pull request** seçeneğine tıklayın.
+6. Pull request'inize bir başlık girin. Varsayılan olarak başlık otomatik olarak dalınızın adı olur. Bu alıştırma için alanı `Add my first file` olarak düzenleyin.
+7. Bir sonraki alan, yaptığınız değişikliklerin açıklamasını girmenize yardımcı olur. Şimdiye kadar yaptıklarınızı açıklayabilirsiniz. Hatırlatma: yeni bir dal oluşturduğunuz, bir dosya oluşturduğunuz ve commit yaptığınız.
 
    ![screenshot showing pull request](/images/Pull-request-description.png)
 
-8. Click **Create pull request**. You will automatically be navigated to your new pull request.
-9. Wait about 20 seconds then refresh this page (the one you're following instructions from). [GitHub Actions](https://docs.github.com/en/actions) will automatically update to the next step.
+8. **Create pull request** seçeneğine tıklayın. Yeni pull request sayfanıza otomatik olarak yönlendirilirsiniz.
+9. Yaklaşık 20 saniye bekleyip talimatları izlediğiniz bu sayfayı yenileyin. [GitHub Actions](https://docs.github.com/en/actions) bir sonraki adıma otomatik olarak geçiş yapacaktır.
 
 > [!NOTE]
-> You may see evidence of GitHub Actions running on the tab with the pull request opened! The image below shows a line you might see on your pull request after the Action finishes running.
+> Pull request sekmesinde GitHub Actions'ın çalıştığına dair bir gösterge görebilirsiniz! Aşağıdaki görsel, Action tamamlandıktan sonra pull request'inizde görebileceğiniz satırı örneklemektedir.
 > 
 > ![screenshot of an example of an actions line](/images/Actions-to-step-4.png)
