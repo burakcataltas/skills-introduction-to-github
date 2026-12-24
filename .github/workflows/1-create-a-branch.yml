@@ -1,4 +1,4 @@
-name: Step 1, Create a branch
+name: Adım 1, Dal oluştur
 
 # This step listens for the learner to create branch `my-first-branch`.
 # This workflow updates from step 1 to step 2.
@@ -18,10 +18,10 @@ permissions:
 jobs:
   # Get the current step to only run the main job when the learner is on the same step.
   get_current_step:
-    name: Check current step number
+    name: Geçerli adım numarasını kontrol et
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Depoyu hazırla
         uses: actions/checkout@v4
       - id: get_step
         run: |
@@ -30,7 +30,7 @@ jobs:
       current_step: ${{ steps.get_step.outputs.current_step }}
 
   on_create_a_branch:
-    name: On create a branch
+    name: Dal oluşturuldu
     needs: get_current_step
 
     # We will only run this action when:
@@ -51,13 +51,13 @@ jobs:
 
     steps:
       # We'll need to check out the repository so that we can edit the README.
-      - name: Checkout
+      - name: Depoyu hazırla
         uses: actions/checkout@v4
         with:
           fetch-depth: 0 # Let's get all the branches.
 
       # In README.md, switch step 1 for step 2.
-      - name: Update to step 2
+      - name: Adım 2'ye geç
         uses: skills/action-update-step@v2
         with:
           token: ${{ secrets.GITHUB_TOKEN }}

@@ -1,4 +1,4 @@
-name: Step 0, Welcome
+name: Adım 0, Hoş geldiniz
 
 # This step triggers after the learner creates a new repository from the template.
 # This workflow updates from step 0 to step 1.
@@ -20,10 +20,10 @@ permissions:
 jobs:
   # Get the current step to only run the main job when the learner is on the same step.
   get_current_step:
-    name: Check current step number
+    name: Geçerli adım numarasını kontrol et
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Depoyu hazırla
         uses: actions/checkout@v4
       - id: get_step
         run: |
@@ -32,7 +32,7 @@ jobs:
       current_step: ${{ steps.get_step.outputs.current_step }}
 
   on_welcome:
-    name: On welcome
+    name: Hoş geldiniz adımı
     needs: get_current_step
 
     # We will only run this action when:
@@ -49,13 +49,13 @@ jobs:
 
     steps:
       # We'll need to check out the repository so that we can edit README.md.
-      - name: Checkout
+      - name: Depoyu hazırla
         uses: actions/checkout@v4
         with:
           fetch-depth: 0 # Let's get all the branches.
 
       # In README.md, switch step 0 for step 1.
-      - name: Update to step 1
+      - name: Adım 1'e geç
         uses: skills/action-update-step@v2
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
